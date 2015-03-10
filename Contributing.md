@@ -2,7 +2,7 @@ Contributions, feature suggestions, and bug reports are more than welcome.
 
 For bug reports, please open an issue. For feature suggestions, either open an issue or catch me on IRC (I hang out in `##csharp` and `#syncthing` on freenode).
 
-If you're planning on submitting code, thank you! If it's a large-ish feature, however, please talk to me first. Bug fixes are always welcome.
+If you're planning on submitting code, thank you! If it's a medium or large feature, however, please talk to me first. Bug fixes are always welcome.
 
 When submitting code, please create a new branch based off `develop`, and do you work on that branch. Clean up the branch if necessary using rebase -i before submitting it as a pull request.
 
