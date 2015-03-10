@@ -22,4 +22,3 @@ Coding Standard
  - Curly brackets should never be ommitted from loops or other control structures.
  - Multiple classes per file are permitted so long as they are closely related, and it aids readability (e.g. many small composed interfaces, an interface and the extension methods on it, or a small interface and its single implementation).
  - Inner classes and inner enums should always be private.
- - All public and protected members should be fully documented. Documentation for private and internal members is optional.
