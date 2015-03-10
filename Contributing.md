@@ -4,7 +4,7 @@ For bug reports, please open an issue. For feature suggestions, either open an i
 
 If you're planning on submitting code, thank you! If it's a medium or large feature, however, please talk to me first. Bug fixes are always welcome.
 
-When submitting code, please create a new branch based off `develop`, and do your work on that branch. Clean up the branch if necessary using rebase -i before submitting it as a pull request.
+When submitting code, please create a new branch based off `develop`, and do your work on that branch. Clean up the branch if necessary using `rebase -i` before submitting it as a pull request.
 
 
 Coding Standard
