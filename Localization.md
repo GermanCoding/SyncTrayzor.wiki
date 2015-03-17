@@ -22,3 +22,4 @@ Contributors
 Many thanks for everyone who's contributed towards the translation effort! You are:
 
  - German: [Adrian Rudnik (kreischweide)](https://github.com/kreischweide)
+ - Dutch: [Heimen Stoffels (Vistaus)](https://www.transifex.com/accounts/profile/Vistaus/)
