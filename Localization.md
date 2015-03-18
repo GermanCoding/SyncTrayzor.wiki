@@ -7,6 +7,8 @@ Translation is hosted by [Transifex](https://www.transifex.com). Please [visit t
 
 New languages have to be approved by a maintainer, but we'll aim to do this as quickly as possible.
 
+If you contribute to a language, please add yourself to the 'TranslatorAttributation' string. This will appear on the 'About' box if your translation is being used.
+
 Process
 -------
 
