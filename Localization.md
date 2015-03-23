@@ -25,3 +25,4 @@ Many thanks for everyone who's contributed towards the translation effort! You a
 
  - German: [Adrian Rudnik (kreischweide)](https://github.com/kreischweide)
  - Dutch: [Heimen Stoffels (Vistaus)](https://www.transifex.com/accounts/profile/Vistaus/)
+ - Spanish: [Diego Sierra (warpito)](https://www.transifex.com/accounts/profile/warpito/)
