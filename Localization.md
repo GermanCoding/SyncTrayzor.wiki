@@ -23,6 +23,25 @@ Contributors
 
 Many thanks for everyone who's contributed towards the translation effort! You are:
 
- - German: [Adrian Rudnik (kreischweide)](https://github.com/kreischweide)
- - Dutch: [Heimen Stoffels (Vistaus)](https://www.transifex.com/accounts/profile/Vistaus/)
- - Spanish: [Diego Sierra (warpito)](https://www.transifex.com/accounts/profile/warpito/)
+ - Czech:
+   - [Václav Obrtlík](https://www.transifex.com/accounts/profile/chucic/)
+ - Slovak:
+   - [Lukáš Černý](https://www.transifex.com/accounts/profile/5c0/)
+ - German:
+   - [Adrian Rudnik (kreischweide)](https://github.com/kreischweide)
+   - [Wasilis Mandratzis-Walz](https://www.transifex.com/accounts/profile/beonex/)
+   - [Kai-Uwe Lankenau](https://www.transifex.com/accounts/profile/KaiUwe/)
+   - [Pascal](https://www.transifex.com/accounts/profile/HotPizzaBox/)
+ - Greek:
+   - [alexxtasi](https://www.transifex.com/accounts/profile/alexxtasi/)
+   - [Wasilis Mandratzis-Walz](https://www.transifex.com/accounts/profile/beonex/)
+ - Russian:
+   - [Ivan Lapenkov](https://www.transifex.com/accounts/profile/Editor/)
+ - Spanish:
+   - [Diego Sierra (warpito)](https://www.transifex.com/accounts/profile/warpito/)
+ - French:
+   - [princejosuah](https://www.transifex.com/accounts/profile/princejosuah/)
+   - [lpoujol](https://www.transifex.com/accounts/profile/lpoujol/)
+   - [Martin Erpicum](https://www.transifex.com/accounts/profile/tintamarre/)
+ - Dutch:
+   - [Heimen Stoffels (Vistaus)](https://www.transifex.com/accounts/profile/Vistaus/)
