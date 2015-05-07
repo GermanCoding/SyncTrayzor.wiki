@@ -45,3 +45,5 @@ Many thanks for everyone who's contributed towards the translation effort! You a
    - [Martin Erpicum](https://www.transifex.com/accounts/profile/tintamarre/)
  - Dutch:
    - [Heimen Stoffels (Vistaus)](https://www.transifex.com/accounts/profile/Vistaus/)
+ - Italian:
+   - [Stefano Stucchi](https://www.transifex.com/accounts/profile/stukdev/)
