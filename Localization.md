@@ -9,6 +9,43 @@ New languages have to be approved by a maintainer, but we'll aim to do this as q
 
 If you contribute to a language, please add yourself to the 'TranslatorAttributation' string. This will appear on the 'About' box if your translation is being used.
 
+Formatting
+----------
+
+SyncTrayzor uses [SmartFormat.NET](https://github.com/scottrippey/SmartFormat.NET) for formatting strings. This allows you to specify plurals, lists, etc, according to the rules of your language.
+
+[The SmartFormat.NET wiki has full documentation](https://github.com/scottrippey/SmartFormat.NET/wiki). 
+
+SyncTrayzor uses the 'short' form of the syntax type (e.g. 'p' rather than 'plural', 'l' rather than 'list', etc). There is no need to manually specify a language (e.g. `{0:p(ru):банан|банана|бананов}`) since SyncTrayzor adds this for you. Just use e.g. `{0:p:банан|банана|бананов}`.
+
+### Plurals
+
+Plurals are specified using the syntax:
+
+> { **Number** : p : **singular** | **plural** *| more...* }
+
+| Number | singular | plural | *more...* |
+|--------|----------|--------|-----------|
+| Any Number, like `int` or `double` | "plural" or "p" or *implicit* | *2-letter language code* | the singular text | the plural text | *more plural forms* |
+
+e.g. `{0:p:1 file|{} files}`
+
+## Lists
+
+Lists are specified using the syntax:
+
+> { **IEnumerable** : l : **template** | **spacer** *| finalSpacer* }
+
+| IEnumerable | template | spacer | *finalSpacer* |
+|-------|------------|----------|---------------|
+| Any `IEnumerable` | "list" or "l" or implicit | required | required | *optional* |
+
+* **template** will be repeated for each item
+* **spacer** will be added after each item except the last
+* *finalSpacer* if supplied, will replace the very final **spacer**
+
+e.g. `{0:l:{}|, |, and}` (might produce 'file1, file2, and file3')
+
 Process
 -------
 
