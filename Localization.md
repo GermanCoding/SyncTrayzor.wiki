@@ -60,10 +60,15 @@ Contributors
 
 Many thanks for everyone who's contributed towards the translation effort! You are:
 
+ - Chinese (China)
+   - [Honpan Lung](https://www.transifex.com/accounts/profile/nebulakl/)
+   - [Radium](https://www.transifex.com/accounts/profile/ztl8702/)
  - Czech:
    - [Václav Obrtlík](https://www.transifex.com/accounts/profile/chucic/)
- - Slovak:
-   - [Lukáš Černý](https://www.transifex.com/accounts/profile/5c0/)
+ - French:
+   - [princejosuah](https://www.transifex.com/accounts/profile/princejosuah/)
+   - [lpoujol](https://www.transifex.com/accounts/profile/lpoujol/)
+   - [Martin Erpicum](https://www.transifex.com/accounts/profile/tintamarre/)
  - German:
    - [Adrian Rudnik (kreischweide)](https://github.com/kreischweide)
    - [Wasilis Mandratzis-Walz](https://www.transifex.com/accounts/profile/beonex/)
@@ -72,15 +77,22 @@ Many thanks for everyone who's contributed towards the translation effort! You a
  - Greek:
    - [alexxtasi](https://www.transifex.com/accounts/profile/alexxtasi/)
    - [Wasilis Mandratzis-Walz](https://www.transifex.com/accounts/profile/beonex/)
+ - Hungarian (Hungary)
+   - [DirektX](https://www.transifex.com/accounts/profile/DirektX/)
+ - Italian (Italy):
+   - [Stefano Stucchi](https://www.transifex.com/accounts/profile/stukdev/)
+ - Portuguese (Brazil)
+   - [Marcos Portnoi](https://www.transifex.com/accounts/profile/locksmith/)
  - Russian:
    - [Ivan Lapenkov](https://www.transifex.com/accounts/profile/Editor/)
- - Spanish:
+ - Spanish (Spain):
    - [Diego Sierra (warpito)](https://www.transifex.com/accounts/profile/warpito/)
- - French:
-   - [princejosuah](https://www.transifex.com/accounts/profile/princejosuah/)
-   - [lpoujol](https://www.transifex.com/accounts/profile/lpoujol/)
-   - [Martin Erpicum](https://www.transifex.com/accounts/profile/tintamarre/)
+
+The following languages have been removed, due to their completion falling below the 75% threshold:
+
+ - Slovak:
+   - [Lukáš Černý](https://www.transifex.com/accounts/profile/5c0/)
  - Dutch:
    - [Heimen Stoffels (Vistaus)](https://www.transifex.com/accounts/profile/Vistaus/)
- - Italian:
-   - [Stefano Stucchi](https://www.transifex.com/accounts/profile/stukdev/)
+ - Catalan (Valencia)
+   - [Carlos de Andrés](https://www.transifex.com/accounts/profile/cardean/)
