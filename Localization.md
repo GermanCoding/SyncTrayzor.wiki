@@ -26,7 +26,7 @@ Plurals are specified using the syntax:
 
 | Number | singular | plural | *more...* |
 |--------|----------|--------|-----------|
-| Any Number, like `int` or `double` | "plural" or "p" or *implicit* | *2-letter language code* | the singular text | the plural text | *more plural forms* |
+| Any Number, like `int` or `double` | the singular text | the plural text | *more plural forms* |
 
 e.g. `{0:p:1 file|{} files}`
 
@@ -38,7 +38,7 @@ Lists are specified using the syntax:
 
 | IEnumerable | template | spacer | *finalSpacer* |
 |-------|------------|----------|---------------|
-| Any `IEnumerable` | "list" or "l" or implicit | required | required | *optional* |
+| Any `IEnumerable` | required | required | *optional* |
 
 * **template** will be repeated for each item
 * **spacer** will be added after each item except the last
