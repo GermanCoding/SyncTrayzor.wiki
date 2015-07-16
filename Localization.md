@@ -65,6 +65,10 @@ Many thanks for everyone who's contributed towards the translation effort! You a
    - [Radium](https://www.transifex.com/accounts/profile/ztl8702/)
  - Czech:
    - [Václav Obrtlík](https://www.transifex.com/accounts/profile/chucic/)
+ - Dutch:
+   - [Heimen Stoffels (Vistaus)](https://www.transifex.com/accounts/profile/Vistaus/)
+   - [Thomas den Hollander](https://www.transifex.com/accounts/profile/ThomasdenH/)
+   - [Nils](https://www.transifex.com/accounts/profile/noodle_/)
  - French:
    - [princejosuah](https://www.transifex.com/accounts/profile/princejosuah/)
    - [lpoujol](https://www.transifex.com/accounts/profile/lpoujol/)
@@ -81,6 +85,8 @@ Many thanks for everyone who's contributed towards the translation effort! You a
    - [DirektX](https://www.transifex.com/accounts/profile/DirektX/)
  - Italian (Italy):
    - [Stefano Stucchi](https://www.transifex.com/accounts/profile/stukdev/)
+ - Japanese
+   - [n13i](https://www.transifex.com/accounts/profile/n13i/)
  - Portuguese (Brazil)
    - [Marcos Portnoi](https://www.transifex.com/accounts/profile/locksmith/)
  - Russian:
@@ -92,7 +98,5 @@ The following languages have been removed, due to their completion falling below
 
  - Slovak:
    - [Lukáš Černý](https://www.transifex.com/accounts/profile/5c0/)
- - Dutch:
-   - [Heimen Stoffels (Vistaus)](https://www.transifex.com/accounts/profile/Vistaus/)
  - Catalan (Valencia)
    - [Carlos de Andrés](https://www.transifex.com/accounts/profile/cardean/)
