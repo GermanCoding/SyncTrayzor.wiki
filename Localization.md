@@ -49,9 +49,9 @@ e.g. `{0:l:{}|, |, and}` (might produce 'file1, file2, and file3')
 Process
 -------
 
-The source language is English. When a new feature which adds strings is merged into the `develop` branch, I'll push the updated source resources file to Transifex (using `tx push -s`). One release cycle may therefore see several updates to the source language's strings.
+The source language is English. When a new feature which adds strings is merged into the `develop` branch, I'll push the updated source resources file to Transifex (using `rake tx:push`). One release cycle may therefore see several updates to the source language's strings.
 
-During the release process any updates to existing languages, and any new langauges which are complete or almost complete, will be incorporated (using `tx pull`).
+During the release process any updates to existing languages, and any new langauges which are complete or almost complete, will be incorporated (using `rake tx:pull`).
 
 If you want to test a specific translation within SyncTrayzor, you can start it with the `culture` flag, e.g. `SyncTrayzor.exe -culture=de` or `SyncTrayzor.exe -culture=fr-FR`. 
 
