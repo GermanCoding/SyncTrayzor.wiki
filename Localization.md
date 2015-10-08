@@ -22,11 +22,11 @@ SyncTrayzor uses the 'short' form of the syntax type (e.g. 'p' rather than 'plur
 
 Plurals are specified using the syntax:
 
-> { **Number** : p : **singular** | **plural** *| more...* }
+> { **Index** : p : **singular** | **plural** *| more...* }
 
-| Number | singular | plural | *more...* |
+| Index | singular | plural | *more...* |
 |--------|----------|--------|-----------|
-| Any Number, like `int` or `double` | the singular text | the plural text | *more plural forms* |
+| Index of the placeholder | the singular text | the plural text | *more plural forms* |
 
 e.g. `{0:p:1 file|{} files}`
 
@@ -34,11 +34,11 @@ e.g. `{0:p:1 file|{} files}`
 
 Lists are specified using the syntax:
 
-> { **IEnumerable** : l : **template** | **spacer** *| finalSpacer* }
+> { **Index** : l : **template** | **spacer** *| finalSpacer* }
 
-| IEnumerable | template | spacer | *finalSpacer* |
+| Index| template | spacer | *finalSpacer* |
 |-------|------------|----------|---------------|
-| Any `IEnumerable` | required | required | *optional* |
+| Index of the placeholder | required | required | *optional* |
 
 * **template** will be repeated for each item
 * **spacer** will be added after each item except the last
