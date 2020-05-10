@@ -4,7 +4,7 @@ Go to :
 
 [https://github.com/syncthing/syncthing/wiki/Getting-Started ](https://github.com/syncthing/syncthing/wiki/Getting-Started )
 
-(...YES, it will eventually redirect you again, but it's better to link the GitHub Syncthnig wili than the target directly)
+(...YES, it will eventually redirect you again, but it's better to link the "GitHub Syncthing wiki" than the target page directly)
 
 # Getting started with _SyncTrayzor_
 
