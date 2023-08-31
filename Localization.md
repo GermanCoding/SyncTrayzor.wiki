@@ -3,7 +3,7 @@ Please Help!
 
 SyncTrayzor is fully internationalized, and is now looking for translators willing to give up an hour (or less) of their time to provide translations.
 
-Translation is hosted by [Transifex](https://www.transifex.com). Please [visit the SyncTrayzor project](https://www.transifex.com/projects/p/synctrayzor/), and start contributing to your language.
+Translation is hosted by [Transifex](https://www.transifex.com). Please [visit the SyncTrayzor project](https://explore.transifex.com/canton7/synctrayzor/), and start contributing to your language.
 
 New languages have to be approved by a maintainer, but we'll aim to do this as quickly as possible.
 
