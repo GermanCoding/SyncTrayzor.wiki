@@ -1,9 +1,12 @@
 Please Help!
 ------------
 
-SyncTrayzor is fully internationalized, and is now looking for translators willing to give up an hour (or less) of their time to provide translations.
+SyncTrayzor is fully internationalized, and is looking for translators willing to give up an hour (or less) of their time to provide translations.
 
-Translation is hosted by [Transifex](https://www.transifex.com). Please [visit the SyncTrayzor project](https://explore.transifex.com/canton7/synctrayzor/), and start contributing to your language.
+> [!NOTE]  
+> The original SyncTrayzor had translations hosted on Transifex. The current maintainer has no access to this project and cannot control its future. A new translation platform is currently being setup. While this is in progress, translations are frozen as is. Please do not edit the translations strings in this repository directly (except for bug fixing).
+>
+> The text below is fairly old and may no longer be relevant.
 
 New languages have to be approved by a maintainer, but we'll aim to do this as quickly as possible.
 
@@ -14,9 +17,11 @@ Formatting
 
 SyncTrayzor uses [SmartFormat.NET](https://github.com/scottrippey/SmartFormat.NET) for formatting strings. This allows you to specify plurals, lists, etc, according to the rules of your language.
 
-[The SmartFormat.NET wiki has full documentation](https://github.com/scottrippey/SmartFormat.NET/wiki). 
+[The SmartFormat.NET wiki has full documentation](https://github.com/scottrippey/SmartFormat.NET/wiki).
 
-SyncTrayzor uses the 'short' form of the syntax type (e.g. 'p' rather than 'plural', 'l' rather than 'list', etc). There is no need to manually specify a language (e.g. `{0:p(ru):банан|банана|бананов}`) since SyncTrayzor adds this for you. Just use e.g. `{0:p:банан|банана|бананов}`.
+Note that SmartFormat v2 used to support aliases for formatter options, e.g. you could write either 'p' or 'plural' for the plural-formatter. This is no longer supported since SmartFormat v3, and you must use the appropriate formatter name.
+
+There is no need to manually specify a language (e.g. `{0:p(ru):банан|банана|бананов}`) since SyncTrayzor adds this for you. Just use e.g. `{0:p:банан|банана|бананов}`.
 
 ### Plurals
 
@@ -34,7 +39,7 @@ e.g. `{0:p:1 file|{} files}`
 
 Lists are specified using the syntax:
 
-> { **Index** : l : **template** | **spacer** *| finalSpacer* }
+> { **Index** : list : **template** | **spacer** *| finalSpacer* }
 
 | Index| template | spacer | *finalSpacer* |
 |-------|------------|----------|---------------|
@@ -44,10 +49,13 @@ Lists are specified using the syntax:
 * **spacer** will be added after each item except the last
 * *finalSpacer* if supplied, will replace the very final **spacer**
 
-e.g. `{0:l:{}|, |, and}` (might produce 'file1, file2, and file3')
+e.g. `{0:list:{}|, |, and}` (might produce 'file1, file2, and file3')
 
 Process
 -------
+
+> [!WARNING]  
+> This process is outdated and no longer exists. To be updated with the new process.
 
 The source language is English. When a new feature which adds strings is merged into the `develop` branch, I'll push the updated source resources file to Transifex (using `rake tx:push`). One release cycle may therefore see several updates to the source language's strings.
 
