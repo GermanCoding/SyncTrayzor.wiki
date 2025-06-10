@@ -4,11 +4,9 @@ Please Help!
 SyncTrayzor is fully internationalized, and is looking for translators willing to give up an hour (or less) of their time to provide translations.
 
 > [!NOTE]  
-> The original SyncTrayzor had translations hosted on Transifex. The current maintainer has no access to this project and cannot control its future. A new translation platform is currently being setup. While this is in progress, translations are frozen as is. Please do not edit the translations strings in this repository directly (except for bug fixing).
->
-> The text below is fairly old and may no longer be relevant.
+> The original SyncTrayzor had translations hosted on Transifex. Translations have since been moved to the main [syncthing project on Weblate](https://hosted.weblate.org/projects/syncthing/synctrayzor/). Please do not edit the translations strings in this repository directly (except for bug fixing).
 
-New languages have to be approved by a maintainer, but we'll aim to do this as quickly as possible.
+New languages have to be setup by a maintainer, contact us on the [syncthing forums](https://forum.syncthing.net/) if you want to translate a new language.
 
 If you contribute to a language, please add yourself to the 'TranslatorAttributation' string. This will appear on the 'About' box if your translation is being used.
 
@@ -54,12 +52,8 @@ e.g. `{0:list:{}|, |, and}` (might produce 'file1, file2, and file3')
 Process
 -------
 
-> [!WARNING]  
-> This process is outdated and no longer exists. To be updated with the new process.
-
-The source language is English. When a new feature which adds strings is merged into the `develop` branch, I'll push the updated source resources file to Transifex (using `rake tx:push`). One release cycle may therefore see several updates to the source language's strings.
-
-During the release process any updates to existing languages, and any new langauges which are complete or almost complete, will be incorporated (using `rake tx:pull`).
+* Register a new account on [Hosted Weblate](https://hosted.weblate.org/), or sign in with your existing account
+* Select your language(s) on the [SyncTrayzor component](https://hosted.weblate.org/projects/syncthing/synctrayzor/) of the syncthing weblate project and start translating! 
 
 If you want to test a specific translation within SyncTrayzor, you can start it with the `culture` flag, e.g. `SyncTrayzor.exe -culture=de` or `SyncTrayzor.exe -culture=fr-FR`. 
 
