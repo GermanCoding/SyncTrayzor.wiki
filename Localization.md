@@ -6,8 +6,6 @@ SyncTrayzor is fully internationalized, and is looking for translators willing t
 > [!NOTE]  
 > The original SyncTrayzor had translations hosted on Transifex. Translations have since been moved to the main [syncthing project on Weblate](https://hosted.weblate.org/projects/syncthing/synctrayzor/). Please do not edit the translations strings in this repository directly (except for bug fixing).
 
-New languages have to be setup by a maintainer, contact us on the [syncthing forums](https://forum.syncthing.net/) if you want to translate a new language.
-
 If you contribute to a language, please add yourself to the 'TranslatorAttributation' string. This will appear on the 'About' box if your translation is being used.
 
 Formatting
