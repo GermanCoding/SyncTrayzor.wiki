@@ -4,7 +4,7 @@ Please Help!
 SyncTrayzor is fully internationalized, and is looking for translators willing to give up an hour (or less) of their time to provide translations.
 
 > [!NOTE]  
-> The original SyncTrayzor had translations hosted on Transifex. Translations have since been moved to the main [syncthing project on Weblate](https://hosted.weblate.org/projects/syncthing/synctrayzor/). Please do not edit the translations strings in this repository directly (except for bug fixing).
+> The original SyncTrayzor had translations hosted on Transifex. Translations have since been moved to the main [syncthing project on Weblate](https://hosted.weblate.org/projects/syncthing/synctrayzor/synctrayzor/). Please do not edit the translations strings in this repository directly (except for bug fixing).
 
 If you contribute to a language, please add yourself to the 'TranslatorAttributation' string. This will appear on the 'About' box if your translation is being used.
 
@@ -51,52 +51,6 @@ Process
 -------
 
 * Register a new account on [Hosted Weblate](https://hosted.weblate.org/), or sign in with your existing account
-* Select your language(s) on the [SyncTrayzor component](https://hosted.weblate.org/projects/syncthing/synctrayzor/) of the syncthing weblate project and start translating! 
+* Select your language(s) on the [SyncTrayzor component](https://hosted.weblate.org/projects/syncthing/synctrayzor/synctrayzor/) of the syncthing weblate project and start translating! 
 
-If you want to test a specific translation within SyncTrayzor, you can start it with the `culture` flag, e.g. `SyncTrayzor.exe -culture=de` or `SyncTrayzor.exe -culture=fr-FR`. 
-
-Contributors
-------------
-
-Many thanks for everyone who's contributed towards the translation effort! You are:
-
- - Chinese (China)
-   - [Honpan Lung](https://www.transifex.com/accounts/profile/nebulakl/)
-   - [Radium](https://www.transifex.com/accounts/profile/ztl8702/)
- - Czech:
-   - [Václav Obrtlík](https://www.transifex.com/accounts/profile/chucic/)
- - Dutch:
-   - [Heimen Stoffels (Vistaus)](https://www.transifex.com/accounts/profile/Vistaus/)
-   - [Thomas den Hollander](https://www.transifex.com/accounts/profile/ThomasdenH/)
-   - [Nils](https://www.transifex.com/accounts/profile/noodle_/)
- - French:
-   - [princejosuah](https://www.transifex.com/accounts/profile/princejosuah/)
-   - [lpoujol](https://www.transifex.com/accounts/profile/lpoujol/)
-   - [Martin Erpicum](https://www.transifex.com/accounts/profile/tintamarre/)
- - German:
-   - [Adrian Rudnik (kreischweide)](https://github.com/kreischweide)
-   - [Wasilis Mandratzis-Walz](https://www.transifex.com/accounts/profile/beonex/)
-   - [Kai-Uwe Lankenau](https://www.transifex.com/accounts/profile/KaiUwe/)
-   - [Pascal](https://www.transifex.com/accounts/profile/HotPizzaBox/)
- - Greek:
-   - [alexxtasi](https://www.transifex.com/accounts/profile/alexxtasi/)
-   - [Wasilis Mandratzis-Walz](https://www.transifex.com/accounts/profile/beonex/)
- - Hungarian (Hungary)
-   - [DirektX](https://www.transifex.com/accounts/profile/DirektX/)
- - Italian (Italy):
-   - [Stefano Stucchi](https://www.transifex.com/accounts/profile/stukdev/)
- - Japanese
-   - [n13i](https://www.transifex.com/accounts/profile/n13i/)
- - Portuguese (Brazil)
-   - [Marcos Portnoi](https://www.transifex.com/accounts/profile/locksmith/)
- - Russian:
-   - [Ivan Lapenkov](https://www.transifex.com/accounts/profile/Editor/)
- - Spanish (Spain):
-   - [Diego Sierra (warpito)](https://www.transifex.com/accounts/profile/warpito/)
-
-The following languages have been removed, due to their completion falling below the 75% threshold:
-
- - Slovak:
-   - [Lukáš Černý](https://www.transifex.com/accounts/profile/5c0/)
- - Catalan (Valencia)
-   - [Carlos de Andrés](https://www.transifex.com/accounts/profile/cardean/)
+If you want to test a specific translation within SyncTrayzor, you can start it with the `culture` flag, e.g. `SyncTrayzor.exe -culture=de` or `SyncTrayzor.exe -culture=fr-FR`.
