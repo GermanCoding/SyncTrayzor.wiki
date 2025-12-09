@@ -15,18 +15,4 @@ Changes will usually be squashed on merge, so feel free to create as many commit
 Coding Standard
 ---------------
 
-> [!IMPORTANT]  
-> The list below used to be the old coding standard from 10+ years ago. It has changed several times since then and currently style is unfortunately not consistent. The current recommendation is to use modern C# conventions (such as those suggested by csharpier).
-
- - Namespaces, classes, methods, and public/protected properties should be in PascalCase.
- - Private fields should be in camelCase, *unless* they are the backing field for a property, in which case they should be in \_camelCaseWithLeadingUnderscore.
- - `this.` should be used for all local method, property, and field access. Qualifying static access in the same manner is not required.
- - Public/protected fields are not allowed, and private properties are discouraged unless there's a good reason for them.
- - `var` is preferred for non-primitive types.
- - C# type aliases are used (rather than CLR types) for primitive type declarations, whereas CLR types are preferred when calling static methods. E.g. `string foo = String.Format(...)`.
- - Fields should be readonly where possible.
- - Fields and properties should generally appear before constructors, and constructors appear before methods, but this can be broken if it aids readability (e.g. grouping a readonly lock object, a private backing field, and a public property).
- - Either all components of an `if/else if/else` structure should omit curly brackets, or none should.
- - Curly brackets should never be ommitted from loops or other control structures.
- - Multiple classes per file are permitted so long as they are closely related, and it aids readability (e.g. many small composed interfaces, an interface and the extension methods on it, or a small interface and its single implementation).
- - Inner classes and inner enums should always be private.
+SyncTrayzor has followed several code standards throughout the years as .NET progressed. Unfortunately, the current code style is not consistent and you will find several different styles in the codebase. For new code, the current recommendation is to use modern C# conventions (such as those suggested by csharpier).
